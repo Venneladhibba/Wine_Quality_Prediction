@@ -8,7 +8,7 @@ import sklearn
 import sys
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score,confusion_matrix,classification_report
-from sklearn.neighbors import KNeighborsClassifier
+from sklearn.naive_bayes import GaussianNB
 import pickle
 import flask
 from flask import Flask,render_template,request
@@ -22,14 +22,16 @@ class Quality_Prediction:
             self.df=self.df.drop(['Id'],axis=1)
             self.X = self.df.iloc[:, :-1]
             self.y = self.df.iloc[:, -1]
-            self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(self.X, self.y, test_size=0.2, random_state=42)
+            self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(self.X, self.y, test_size=0.2, random_state=42,stratify=self.y)
         except Exception as e:
             er_ty,er_msg,er_line=sys.exc_info()
+
+
             print(f"Error in line no.{er_line} due to {er_ty} reason is {er_msg}")
 
     def training(self):
         try:
-            self.reg=KNeighborsClassifier(n_neighbors=33)
+            self.reg=GaussianNB()
             self.reg.fit(self.X_train,self.y_train)
             # Finding Training Accuracy and Loss
             self.train_predictions = self.reg.predict(self.X_train)
