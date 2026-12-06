@@ -89,7 +89,7 @@ Wine-Quality-Prediction/
 **Step 1: Clone the repository**
 
 ```bash
-git clone 
+git clone https://github.com/Venneladhibba/Wine_Quality_Prediction
 ```
 
 **Step 2: Navigate to the project folder**
