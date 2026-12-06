@@ -4,7 +4,7 @@
 
 Wine Quality Prediction is a Machine Learning project that predicts the quality of wine based on its physicochemical properties.
 
-The project uses the **K-Nearest Neighbors (KNN) Classification algorithm** to predict wine quality based on different input features such as acidity, density, pH, sulphates, and alcohol content.
+The project uses the **Naive Bayes Classification algorithm** to predict wine quality based on different input features such as acidity, density, pH, sulphates, and alcohol content.
 
 A web application is developed using **Flask**, where users can enter wine characteristics and get the predicted wine quality.
 
@@ -12,7 +12,7 @@ A web application is developed using **Flask**, where users can enter wine chara
 
 - Predict wine quality using Machine Learning.
 - Understand and analyze wine physicochemical properties.
-- Implement the KNN classification algorithm.
+- Implement the Naive Bayes classification algorithm.
 - Evaluate model performance using classification metrics.
 - Develop a user-friendly web application using Flask.
 
@@ -44,9 +44,9 @@ The `Id` column is removed before training the model.
 
 ## 🤖 Machine Learning Algorithm
 
-**K-Nearest Neighbors (KNN) Classifier**
+**Naive Bayes Classifier**
 
-KNN is a supervised Machine Learning algorithm used for classification problems.
+Naive Bayes is a supervised Machine Learning algorithm used for classification problems.
 
 In this project:
 - The dataset is divided into training and testing sets.
@@ -89,7 +89,7 @@ Wine-Quality-Prediction/
 **Step 1: Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone 
 ```
 
 **Step 2: Navigate to the project folder**
@@ -114,7 +114,7 @@ The following steps are performed:
 2. Remove the unnecessary Id column.
 3. Separate input features (X) and target variable (y).
 4. Split the dataset into training and testing sets.
-5. Create a KNN classification model with 33 neighbors.
+5. Create a Naive Bayes classification model with 33 neighbors.
 6. Train the model using training data.
 7. Evaluate the model using testing data.
 8. Save the trained model as a pickle file named `Wine_Model.pkl`.
@@ -190,4 +190,4 @@ Skills: Python | Machine Learning | Flask | HTML | CSS
 
 This project demonstrates how Machine Learning can be used to predict wine quality based on its physicochemical characteristics.
 
-It combines a KNN classification model with a Flask web application to provide an interactive wine quality prediction system.
+It combines a Naive Bayes classification model with a Flask web application to provide an interactive wine quality prediction system.
