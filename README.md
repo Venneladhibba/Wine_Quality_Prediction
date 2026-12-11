@@ -52,7 +52,6 @@ In this project:
 - The dataset is divided into training and testing sets.
 - 80% of the data is used for training.
 - 20% of the data is used for testing.
-- The number of neighbors is set to 33.
 - The trained model is evaluated using accuracy score, confusion matrix, and classification report.
 
 ## 🛠️ Technologies Used
@@ -114,7 +113,7 @@ The following steps are performed:
 2. Remove the unnecessary Id column.
 3. Separate input features (X) and target variable (y).
 4. Split the dataset into training and testing sets.
-5. Create a Naive Bayes classification model with 33 neighbors.
+5. Create a Naive Bayes classification model.
 6. Train the model using training data.
 7. Evaluate the model using testing data.
 8. Save the trained model as a pickle file named `Wine_Model.pkl`.
